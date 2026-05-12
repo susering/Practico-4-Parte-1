@@ -1,0 +1,57 @@
+/* Estilo para el titulo principal con ID*/
+#titulo {
+    color: navy;        /*Azul oscuro*/
+    text-align: center;     /*Centrado*/
+    font-size: 30px;
+    transition: 0.5s;
+}
+
+/* Estilo para los párrafos con clase 'descripción' */
+.descripcion {
+    color: #333;    /*Gris oscuro*/
+    font-family: 'Courier New';
+    background-color: #e0f7fa;      /*Celeste claro*/
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+/* Estilo para subtitulos con clase 'subtitulo'*/
+.subtitulo {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Estilo para la lista */
+ul {
+    border: 2px solid #ccc;
+    margin: 20px;
+    background-color: #f9f9f9;
+    padding: 10px;
+}
+
+/* Estilo para la firma */
+.firma{
+    text-align: right;
+    font-style: italic;
+    color: #666;
+    font-size: 14px;
+}
+
+.boton{
+    
+    display: flex; /* ← necesario para que funcione transform */
+    background-color: rgb(0, 146, 132);
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    padding: 5px;
+    border-radius: 5px;
+    transition: 0.5s; /* ← para la animación suave */
+    width: 175px;
+
+}
+
+.boton:hover{
+    transform: translateY(-5px);
+}
